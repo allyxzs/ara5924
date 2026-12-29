@@ -1,0 +1,33 @@
+{
+ "n": 5924,
+ "name": "Farm Animals Curator",
+ "function": "Organizer for fences, troughs and drinkers",
+ "palette": "#70d6ff",
+ "layout": "rows",
+ "port": 59240,
+ "defaults": [
+  38.0,
+  9.5,
+  2.0,
+  10.0
+ ],
+ "result": [
+  28.5,
+  2.85,
+  29.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (herd and flock tasks)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M18 44 h84 M18 72 h84 M34 28 v62 M60 28 v62 M86 28 v62\" stroke=\"#70d6ff\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"58\" r=\"9\" fill=\"none\" stroke=\"#70d6ff\" stroke-width=\"5\"/></svg>"
+}
