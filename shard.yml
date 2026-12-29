@@ -1,0 +1,10 @@
+name: ara5924
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Farm Animals Curator — Organizer for fences, troughs and drinkers (ARA 5924, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5924:
+    main: src/main.cr
